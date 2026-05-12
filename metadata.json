@@ -1,0 +1,6 @@
+{
+  "name": "Curve Pattern Lock",
+  "description": "A pattern lock screen that allows user to dynamically curve the lines between dots by sweeping their pointer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
